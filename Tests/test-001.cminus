@@ -1,0 +1,10 @@
+int x;
+bool flag;
+
+void main() {
+    cin >> x;
+    cout << "The value is: \n";
+    if (x <= 10) {
+        return;
+    }
+}
