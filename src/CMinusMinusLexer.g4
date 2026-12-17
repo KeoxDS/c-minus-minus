@@ -1,8 +1,6 @@
 lexer grammar CMinusMinusLexer;
 
-// ==========================================
-// 1. Reserved Words
-// ==========================================
+// Reserved Words
 INT      : 'int' ;
 BOOL     : 'bool' ;
 VOID     : 'void' ;
@@ -15,9 +13,7 @@ RETURN   : 'return' ;
 CIN      : 'cin' ;
 COUT     : 'cout' ;
 
-// ==========================================
-// 2. Operators and Punctuation
-// ==========================================
+// Operators and Punctuation
 // Two-character operators must precede single-character operators
 ASSIGN        : '=' ;
 LESS          : '<' ;
@@ -46,9 +42,7 @@ RBRACKET      : ']' ;
 SEMICOLON     : ';' ;
 COMMA         : ',' ;
 
-// ==========================================
-// 3. Literals & Identifiers
-// ==========================================
+// Literals & Identifiers
 // Integer literals: one or more digits
 INTLITERAL    : [0-9]+ ;
 
@@ -58,17 +52,13 @@ ID            : [a-zA-Z_] [a-zA-Z0-9_]* ;
 // String literals: enclosed in quotes; allows escaped quotes, backslash, t, n, etc.
 STRINGLITERAL : '"' ( ~["\\\r\n] | '\\' ['"\\tn] )* '"' ;
 
-// ==========================================
-// 4. Comments & Whitespace (Skipped)
-// ==========================================
+// Comments & Whitespace (Skipped)
 // Single-line comments starting with // or #
 COMMENT       : ('//' | '#') ~[\r\n]* -> skip ;
 
 // Whitespace (spaces, tabs, newlines)
 WS            : [ \t\r\n]+ -> skip ;
 
-// ==========================================
-// 5. Error Catch-All (Invalid Characters)
-// ==========================================
+// Error Catch-All (Invalid Characters)
 // Captures any character not matched by earlier rules
 ERROR_CHAR    : . ;

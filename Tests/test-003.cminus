@@ -1,0 +1,44 @@
+int x;
+int x;
+void badGlobal;
+int emptyArr[0];
+int arr[5];
+
+int add(int a, int a) {
+    int a;
+    if (1) {
+        return true;
+    }
+}
+
+void helper() {
+    return 42;
+}
+
+void main(int arg) {
+    bool b;
+    int inner;
+
+    y = 10;
+    x = true;
+    b = !x;
+    x = -b;
+    x = x + b;
+    b = x == b;
+    x = arr;
+    x = x[0];
+    x = arr[true];
+    cin >> helper;
+    cout << helper();
+    helper(1);
+    missingFn();
+
+    if (x) {
+        int inner;
+        inner = 5;
+    }
+
+    while (x + 1) {
+        inner = 2;
+    }
+}
